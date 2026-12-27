@@ -71,11 +71,7 @@ Project 6: OMNI Guard (not started yet)
 Desc: Developing intelligent armor integrating AI, sensors, and radio frequencies for secure communication.
 Implementing Elliptic Curve Cryptography for encrypted data exchange.
 
-Here is my story:
-
-I'm Nigerian. I left Nigeria 2 years ago to Iraq with the purpose of working here and supporting my family back home with what ever I can. In my first year I realize that I can't make it in life with working 12 hrs as a janitor, so I started learning programming and I loved it.
-
-After about 6 - 7 months I grasp alot and even started building little stuff, like my telegram bots, and mini offline voice assistant[you can see everything about these projects on my LinkedIn (https://iq.linkedin.com/in/ahmad-lawan-4957bb343) ] . I kept on going further, I started learning AI/ML, CV solutions, I play with them for a while and then once I got an idea 💡 of why can't I build a fitness app that can actually feel real, so I came up with NEXT-LEVEL-FITNESS, and I built it so far, till date and I finally got an MVP.
+.
 
 
 Here is my work on next level fitness.
